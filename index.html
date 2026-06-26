@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АО АГРОСИСТЕМА — Научно-консультационный центр</title>
+    <style>
+        :root {
+            --primary: #f39200; 
+            --secondary: #2b2b2a; 
+            --bg-color: #faf7f2; 
+            --white: #ffffff;
+            --text-main: #333333;
+            --text-light: #666666;
+            --border: #e2decb;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Arial', sans-serif; scroll-behavior: smooth; }
+        body { background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; }
+
+        header { background-color: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; }
+        .header-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; }
+        .logo img { height: 60px; width: auto; }
+        nav ul { display: flex; list-style: none; gap: 25px; }
+        nav a { text-decoration: none; color: var(--secondary); font-weight: 600; font-size: 14px; text-transform: uppercase; }
+
+        /* Фото с фильтром 0.5 */
+        .hero { background-image: linear-gradient(rgba(43, 43, 42, 0.5), rgba(43, 43, 42, 0.5)), url('images/IMG_20260123_230406_993.jpg'); background-size: cover; background-position: center; color: var(--white); padding: 100px 20px; }
+        .hero-content { max-width: 1200px; margin: 0 auto; }
+        .hero h1 { font-size: 42px; font-weight: 900; margin-bottom: 20px; }
+        .hero span { color: var(--primary); }
+
+        section { padding: 80px 20px; max-width: 1200px; margin: 0 auto; }
+        .section-header h2 { font-size: 32px; color: var(--secondary); margin-bottom: 40px; }
+
+        .about-text { background: var(--white); padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); border: 1px solid var(--border); }
+        .stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px; }
+        .stat-mini { background: var(--bg-color); padding: 20px; border-radius: 8px; border-left: 4px solid var(--primary); }
+        .stat-mini strong { display: block; font-size: 28px; color: var(--secondary); margin-bottom: 5px; }
+
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .feature-card { background: var(--white); border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+        .card-img { width: 100%; height: 220px; object-fit: cover; display: block; }
+        .card-content { padding: 25px; }
+        .card-content h3 { font-size: 20px; color: var(--secondary); margin-bottom: 15px; }
+        .card-content p { color: var(--text-light); font-size: 15px; }
+
+        .shareholders-section { background: var(--white); border-radius: 12px; padding: 50px; border-top: 5px solid var(--primary); }
+        .notice-box { background: rgba(243, 146, 0, 0.05); border: 1px solid var(--primary); padding: 30px; border-radius: 8px; }
+        .notice-box h4 { color: var(--primary); margin-bottom: 15px; font-size: 20px; text-transform: uppercase; }
+
+        footer { background: var(--secondary); color: #cccccc; padding: 60px 20px 30px; margin-top: 50px; }
+        .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+        .footer-col h4 { color: var(--primary); margin-bottom: 20px; }
+        .legal-text { max-width: 1200px; margin: 40px auto 0; padding-top: 20px; border-top: 1px solid #444; text-align: center; font-size: 12px; color: #888; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a href="#" class="logo"><img src="images/Logo_vertical.png" alt="Логотип АГРОСИСТЕМА"></a>
+            <nav>
+                <ul>
+                    <li><a href="#about">О компании</a></li>
+                    <li><a href="#activity">Деятельность</a></li>
+                    <li><a href="#shareholders">Акционерам</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Научно-консультационный центр <span>АГРОСИСТЕМА</span></h1>
+            <p>Комплексное сопровождение аграрного бизнеса, внедрение передовых технологий выращивания и реализация высококачественного семенного материала, адаптированного к климатическим условиям Сибири</p>
+        </div>
+    </div>
+
+    <section id="about">
+        <div class="section-header"><h2>О компании</h2></div>
+        <div class="about-text">
+            <p>АО «АГРОСИСТЕМА» — ведущий дистрибьютор семян и агросервиса в Восточной Сибири. За 6 лет работы мы заняли уверенную позицию лидера в регионе, став владельцем одного из самых масштабных в России портфелей семян отечественной и импортной селекции, включая собственные разработки элитных сортов</p>
+            <div class="stats-row">
+                <div class="stat-mini"><strong>ТОП-2</strong><span>в Сибири</span></div>
+                <div class="stat-mini"><strong>ТОП-6</strong><span>в России</span></div>
+                <div class="stat-mini"><strong>212</strong><span>крупных хозяйств-клиентов</span></div>
+                <div class="stat-mini"><strong>124</strong><span>наименования в портфеле</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activity">
+        <div class="section-header"><h2>Наша деятельность</h2></div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <img src="images/IMG-20220819-WA0004.jpg" alt="Собственная селекция" class="card-img">
+                <div class="card-content">
+                    <h3>Собственная селекция</h3>
+                    <p>Наши разработки адаптированы к суровому климату Восточной Сибири. Эксклюзивные сорта с высокой урожайностью: рапс, пшеница, картофель и соя, достигающая 60 ц/га</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <img src="images/IMG_20260430_210547_840.jpg" alt="Масштабируемая B2B-модель" class="card-img">
+                <div class="card-content">
+                    <h3>Масштабируемая B2B-модель</h3>
+                    <p>Прямые продажи крупным агрохолдингам без лишних посредников. Цепочка поставок от производства до поля клиента осуществляется собственным автопарком</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <img src="images/IMG_20260228_103425_560.jpg" alt="Экосистема Одно окно" class="card-img">
+                <div class="card-content">
+                    <h3>Экосистема Одно окно</h3>
+                    <p>Полный цикл работы с клиентом, от разработки сортов и продажи семян до поставки СЗР и круглосуточного агросопровождения 24/7</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shareholders">
+        <div class="shareholders-section">
+            <div class="section-header"><h2>Информация для акционеров</h2></div>
+            <div class="notice-box">
+                <h4>Уведомление</h4>
+                <p>Уважаемые акционеры! Настоящим уведомляем вас о </p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>АО «АГРОСИСТЕМА»</h4>
+                <p>ОГРН: 1263800000947</p>
+                <p>ИНН: 3849112013</p>
+                <p>Адрес: 664003, ИРКУТСКАЯ ОБЛАСТЬ, Г.О. ГОРОД ИРКУТСК, Г. ИРКУТСК, УЛ. КОММУНАРОВ, Д. 16, ПОМЕЩ. 41</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контактная информация</h4>
+                <p>Телефон: 8-800-10-10-252</p>
+                <p>Email: nkc-agro@mail.ru</p>
+            </div>
+        </div>
+        <div class="legal-text">
+            © 2020 АКЦИОНЕРНОЕ ОБЩЕСТВО "АГРОСИСТЕМА". Все права защищены. Раздел "Акционерам" выполняет функцию официального информирования в соответствии с законодательством Российской Федерации и Уставом Акционерного общества "Агросистема".
+        </div>
+    </footer>
+
+</body>
+</html>
